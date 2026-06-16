@@ -3,9 +3,8 @@
     <link name="base_link">
         <inertial>
             <origin xyz="-0.00051929 0.022743 0.12782" rpy="0 0 0" />
-            <mass value="3.464" />
-            <inertia ixx="0.6655" ixy="-0.00054813" ixz="-0.0016176"
-                    iyy="0.46727" iyz="-0.0021138" izz="1.1037" />
+            <mass value="30.464" />
+            <inertia ixx="0.6655" ixy="-0.00054813" ixz="-0.0016176" iyy="0.46727" iyz="-0.0021138" izz="1.1037" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -26,10 +25,9 @@
 
     <link name="link_yaw1">
         <inertial>
-        <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
-        <mass value="0.8259" />
-        <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05"
-                iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
+            <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
+            <mass value="0.8259" />
+            <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05" iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -59,8 +57,7 @@
         <inertial>
             <origin xyz="5.0479E-07 0.0023009 -8.7519E-07" rpy="0 0 0" />
             <mass value="0.36495" />
-            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09"
-                    iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
+            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09" iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -88,10 +85,9 @@
 
     <link name="link_yaw2">
         <inertial>
-        <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
-        <mass value="0.8259" />
-        <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05"
-                iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
+            <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
+            <mass value="0.8259" />
+            <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05" iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -121,8 +117,7 @@
         <inertial>
             <origin xyz="5.0479E-07 0.0023009 -8.7519E-07" rpy="0 0 0" />
             <mass value="0.36495" />
-            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09"
-                    iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
+            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09" iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -150,10 +145,9 @@
 
     <link name="link_yaw3">
         <inertial>
-        <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
-        <mass value="0.8259" />
-        <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05"
-                iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
+            <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
+            <mass value="0.8259" />
+            <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05" iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -183,8 +177,7 @@
         <inertial>
             <origin xyz="5.0479E-07 0.0023009 -8.7519E-07" rpy="0 0 0" />
             <mass value="0.36495" />
-            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09"
-                    iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
+            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09" iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -212,10 +205,9 @@
 
     <link name="link_yaw4">
         <inertial>
-        <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
-        <mass value="0.8259" />
-        <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05"
-                iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
+            <origin xyz="-0.010257 -0.0011369 -0.064839" rpy="0 0 0" />
+            <mass value="0.8259" />
+            <inertia ixx="0.00060151" ixy="1.2904E-05" ixz="-9.0688E-05" iyy="0.00078014" iyz="1.4436E-05" izz="0.0006025" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -245,8 +237,7 @@
         <inertial>
             <origin xyz="5.0479E-07 0.0023009 -8.7519E-07" rpy="0 0 0" />
             <mass value="0.36495" />
-            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09"
-                    iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
+            <inertia ixx="0.00041642" ixy="-1.4943E-09" ixz="-2.1546E-09" iyy="0.00075667" iyz="2.5907E-09" izz="0.00041642" />
         </inertial>
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
